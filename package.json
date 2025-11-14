@@ -1,0 +1,36 @@
+{
+  "name": "enabula-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prisma:migrate": "prisma migrate dev --name init",
+    "prisma:generate": "prisma generate"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.8.0",
+    "@tailwindcss/postcss": "^4.1.17",
+    "autoprefixer": "^10.4.14",
+    "axios": "^1.4.0",
+    "clsx": "^1.2.1",
+    "dotenv": "^16.0.3",
+    "next": "14.0.0",
+    "postcss": "^8.4.24",
+    "react": "18.3.0",
+    "react-dom": "18.3.0",
+    "sqlite3": "^5.1.6",
+    "swr": "^2.2.0",
+    "tailwindcss": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.4",
+    "eslint": "8.46.0",
+    "eslint-config-next": "14.0.0",
+    "prisma": "^5.8.0",
+    "typescript": "^5.5.0"
+  }
+}
